@@ -48,7 +48,7 @@ You can find it in the task manager while running the program. Put it with the `
 
 `app_id` You can get it on [Discord Developer Portal](https://discord.com/developers/applications/) by creating an application and copying it's id.
 
-### `discord_rpc` Part
+### 🎨 `discord_rpc` Part
 Under this key you can remove some of the keys to leave only ones that needed.
 
 `details:` and `state:` are for the text in the status. If both used, `details` text will be first line and `state` - second.
@@ -62,7 +62,7 @@ But for convenience and stability you can upload images on [Discord Developer Po
 
 `large_text` and `small_text` are for the text that is displayed when you hover over the image respectively.
 
-### `custom_rpc_executable_path` Part
+### 🛸 `custom_rpc_executable_path` Part
 If you have your own script that displays RPC, you can put execution path for that script. It will be launched when specified program will be detected in focus. Also use executable commands like `python` to run python scripts.
 
 If you use this method you don't have to specify `discord_rpc` stuff.
