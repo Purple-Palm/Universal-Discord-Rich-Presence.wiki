@@ -1,7 +1,7 @@
 # Regular Settings
 At the top of [`config.yml`](https://github.com/Purple-Palm/Universal-Discord-Rich-Presence/main/config.yml) you can find two (for now) settings.
 
-### default_app_id
+### `default_app_id`
 ```yaml
 default_app_id: ""
 ```
@@ -9,7 +9,7 @@ This setting is responsible to contain an Application Id to use it in two circum
 1. As a fallback application ID to carry RPC status if there's no specific application id specified for particular program
 2. As a main application ID to use in case of `force_default_id` set to `true`
 
-### force_default_id
+### `force_default_id`
 ```yaml
 force_default_id: false
 ```
@@ -48,7 +48,7 @@ You can find it in the task manager while running the program. Put it with the `
 
 `app_id` You can get it on [Discord Developer Portal](https://discord.com/developers/applications/) by creating an application and copying it's id.
 
-### discord_rpc Part
+### `discord_rpc` Part
 Under this key you can remove some of the keys to leave only ones that needed.
 
 `details:` and `state:` are for the text in the status. If both used, `details` text will be first line and `state` - second.
@@ -62,7 +62,7 @@ But for convenience and stability you can upload images on [Discord Developer Po
 
 `large_text` and `small_text` are for the text that is displayed when you hover over the image respectively.
 
-### custom_rpc_executable_path Part
+### `custom_rpc_executable_path` Part
 If you have your own script that displays RPC, you can put execution path for that script. It will be launched when specified program will be detected in focus. Also use executable commands like `python` to run python scripts.
 
 If you use this method you don't have to specify `discord_rpc` stuff.
