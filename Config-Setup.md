@@ -1,6 +1,5 @@
 # Regular Settings
 At the top of [`config.yml`](https://github.com/Purple-Palm/Universal-Discord-Rich-Presence/blob/433b66595f6c38ae3be0bbc3ad07ba758db636ff/config.yml) you can find two (for now) settings.
-***
 
 ### `default_app_id`
 ```yaml
