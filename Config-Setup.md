@@ -1,5 +1,5 @@
 # Regular Settings
-At the top of [`config.yml`](https://github.com/Purple-Palm/Universal-Discord-Rich-Presence/main/config.yml) you can find two (for now) settings.
+At the top of [`config.yml`](repo:Purple-Palm/Universal-Discord-Rich-Presence config.yml) you can find two (for now) settings.
 
 ### `default_app_id`
 ```yaml
