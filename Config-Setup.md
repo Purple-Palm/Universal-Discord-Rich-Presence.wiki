@@ -1,5 +1,7 @@
 # Regular Settings
 At the top of [`config.yml`](https://github.com/Purple-Palm/Universal-Discord-Rich-Presence/blob/433b66595f6c38ae3be0bbc3ad07ba758db636ff/config.yml) you can find two (for now) settings.
+***
+***
 
 ### `default_app_id`
 ```yaml
@@ -48,6 +50,8 @@ You can find it in the task manager while running the program. Put it with the `
 
 `app_id` You can get it on [Discord Developer Portal](https://discord.com/developers/applications/) by creating an application and copying it's id.
 
+***
+
 ### 🎨 `discord_rpc` Part
 Under this key you can remove some of the keys to leave only ones that needed.
 
@@ -61,6 +65,8 @@ To set these images you can use direct link to the image (like imgur: https://i.
 But for convenience and stability you can upload images on [Discord Developer Portal](https://discord.com/developers/applications/) in **Rich Presence** tab -> **Art Assets** (It takes a while to upload). Then you put that short name into the key to display it in small or large image
 
 `large_text` and `small_text` are for the text that is displayed when you hover over the image respectively.
+
+***
 
 ### 🛸 `custom_rpc_executable_path` Part
 If you have your own script that displays RPC, you can put execution path for that script. It will be launched when specified program will be detected in focus. Also use executable commands like `python` to run python scripts.
