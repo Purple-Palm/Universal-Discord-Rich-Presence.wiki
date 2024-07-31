@@ -19,7 +19,6 @@ When set to `true`, it forces all RPC statuses to use `default_app_id` regardles
 # Add New Status
 ### Template
 ```yaml
-template:
    TheProgram: # Like a short program name or ID (e. steam: , SPOTIFY: , VSCode: , EpicGamesLauncher)
     name: The Program # Name that will be displayed in the console 
     enable: true # Enable/Disable detection and display of this program
